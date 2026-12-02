@@ -1033,10 +1033,9 @@
      "source": "flyer",
      "store": "metro",
      "stores": {
-      "farmboy": 5.99,
-      "freshco": 5.0,
-      "loblaws": 4.0,
-      "longos": 3.99,
+      "freshco": 6.0,
+      "loblaws": 5.97,
+      "longos": 5.35,
       "metro": 2.49,
       "sobeys": 4.99,
       "superstore": 6.0,
@@ -3350,7 +3349,7 @@
      "store": "walmart",
      "stores": {
       "farmboy": 8.99,
-      "freshco": 4.94,
+      "freshco": 6.49,
       "loblaws": 2.5,
       "longos": 3.49,
       "metro": 3.49,
@@ -3363,5 +3362,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-01T00:02:10.895052+00:00"
+ "updated": "2026-12-02T08:55:17.816840+00:00"
 }
