@@ -475,10 +475,11 @@
     "2026-12-03": {
      "p": 3.97,
      "per": null,
-     "product": "Great Value Applewood Flavoured Naturally Smoked Bacon",
+     "product": "Great Value Thick Sliced Naturally Smoked Bacon",
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 9.99,
       "loblaws": 6.0,
       "longos": 6.0,
       "metro": 5.99,
@@ -1139,7 +1140,7 @@
       "metro": 4.99,
       "sobeys": 4.49,
       "superstore": 3.0,
-      "walmart": 3.98
+      "walmart": 3.97
      }
     }
    }
@@ -2057,6 +2058,7 @@
      "source": "flyer",
      "store": "sobeys",
      "stores": {
+      "farmboy": 5.99,
       "sobeys": 5.44,
       "walmart": 7.98
      }
@@ -3682,5 +3684,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-03T13:18:34.003371+00:00"
+ "updated": "2026-12-04T19:41:35.169211+00:00"
 }
