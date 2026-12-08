@@ -475,11 +475,11 @@
     "2026-12-03": {
      "p": 3.97,
      "per": null,
-     "product": "Great Value Applewood Flavoured Naturally Smoked Bacon",
+     "product": "Great Value Reduced Sodium Naturally Smoked Bacon",
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 9.99,
+      "farmboy": 3.99,
       "loblaws": 6.0,
       "longos": 6.0,
       "metro": 5.99,
@@ -3684,5 +3684,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-08T00:28:29.837965+00:00"
+ "updated": "2026-12-08T22:20:29.844556+00:00"
 }
