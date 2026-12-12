@@ -521,7 +521,7 @@
      "source": "flyer",
      "store": "walmart",
      "stores": {
-      "farmboy": 3.99,
+      "farmboy": 5.99,
       "longos": 6.99,
       "metro": 3.99,
       "sobeys": 5.99,
@@ -1228,20 +1228,21 @@
      }
     },
     "2026-12-10": {
-     "p": 3.98,
+     "p": 3.97,
      "per": null,
-     "product": "Great Value Thick Cheddar Style Process Cheese Slices",
-     "source": "ecom",
+     "product": "Philadelphia cream cheese",
+     "source": "flyer",
      "store": "walmart",
      "stores": {
       "costco": 64.99,
-      "freshco": 4.99,
+      "farmboy": 3.99,
+      "freshco": 3.99,
       "loblaws": 4.99,
       "longos": 6.99,
       "metro": 5.49,
-      "sobeys": 4.77,
+      "sobeys": 3.99,
       "superstore": 5.97,
-      "walmart": 3.98
+      "walmart": 3.97
      }
     }
    }
@@ -4004,5 +4005,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-11T04:21:24.210226+00:00"
+ "updated": "2026-12-12T04:08:38.891082+00:00"
 }
