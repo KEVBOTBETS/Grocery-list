@@ -135,6 +135,17 @@
      "stores": {
       "walmart": 2.97
      }
+    },
+    "2026-12-17": {
+     "p": 2.97,
+     "per": null,
+     "product": "Mott's Fruitsations Original 100% Apple Sauce 620 Ml",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "sobeys": 2.99,
+      "walmart": 2.97
+     }
     }
    }
   },
@@ -340,6 +351,19 @@
       "superstore": 6.0,
       "walmart": 0.41
      }
+    },
+    "2026-12-17": {
+     "p": 0.41,
+     "per": null,
+     "product": "Apple, Cortland",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "farmboy": 5.99,
+      "freshco": 1.99,
+      "metro": 2.49,
+      "walmart": 0.41
+     }
     }
    }
   },
@@ -529,6 +553,22 @@
       "superstore": 5.0,
       "walmart": 3.97
      }
+    },
+    "2026-12-17": {
+     "p": 3.49,
+     "per": null,
+     "product": "Schneiders Bacon or Fully Cooked Strips",
+     "source": "flyer",
+     "store": "longos",
+     "stores": {
+      "costco": 13.99,
+      "farmboy": 5.99,
+      "longos": 3.49,
+      "metro": 3.99,
+      "sobeys": 4.99,
+      "superstore": 3.5,
+      "walmart": 3.97
+     }
     }
    }
   },
@@ -647,6 +687,16 @@
      }
     },
     "2026-12-10": {
+     "p": 0.29,
+     "per": null,
+     "product": "Banana",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 0.29
+     }
+    },
+    "2026-12-17": {
      "p": 0.29,
      "per": null,
      "product": "Banana",
@@ -864,6 +914,23 @@
       "superstore": 2.5,
       "walmart": 1.97
      }
+    },
+    "2026-12-17": {
+     "p": 1.5,
+     "per": null,
+     "product": "FRENCH OR ITALIAN BREAD, 370-568 G",
+     "source": "flyer",
+     "store": "superstore",
+     "stores": {
+      "farmboy": 3.99,
+      "freshco": 2.89,
+      "loblaws": 3.0,
+      "longos": 2.99,
+      "metro": 3.5,
+      "sobeys": 2.67,
+      "superstore": 1.5,
+      "walmart": 1.97
+     }
     }
    }
   },
@@ -1031,6 +1098,20 @@
       "longos": 5.99,
       "metro": 4.44,
       "superstore": 6.99,
+      "walmart": 4.97
+     }
+    },
+    "2026-12-17": {
+     "p": 2.99,
+     "per": null,
+     "product": "Flavoured Butter",
+     "source": "flyer",
+     "store": "sobeys",
+     "stores": {
+      "farmboy": 5.49,
+      "freshco": 5.99,
+      "loblaws": 6.5,
+      "sobeys": 2.99,
       "walmart": 4.97
      }
     }
@@ -1243,6 +1324,24 @@
       "superstore": 5.97,
       "walmart": 3.97
      }
+    },
+    "2026-12-17": {
+     "p": 3.98,
+     "per": null,
+     "product": "Great Value Thick Cheddar Style Process Cheese Slices",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "costco": 189.99,
+      "farmboy": 27.17,
+      "freshco": 4.99,
+      "loblaws": 7.0,
+      "longos": 6.99,
+      "metro": 4.44,
+      "sobeys": 5.49,
+      "superstore": 6.0,
+      "walmart": 3.98
+     }
     }
    }
   },
@@ -1431,6 +1530,19 @@
       "metro": 9.99,
       "sobeys": 5.99,
       "superstore": 14.0,
+      "walmart": 2.98
+     }
+    },
+    "2026-12-17": {
+     "p": 2.98,
+     "per": null,
+     "product": "Your Fresh Market Smoked Chicken Breast",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "loblaws": 14.0,
+      "longos": 11.99,
+      "sobeys": 6.49,
       "walmart": 2.98
      }
     }
@@ -1643,6 +1755,22 @@
       "superstore": 7.0,
       "walmart": 5.77
      }
+    },
+    "2026-12-17": {
+     "p": 5.77,
+     "per": null,
+     "product": "Great Value Instant Coffee 200 G",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "costco": 15.49,
+      "freshco": 15.99,
+      "loblaws": 7.5,
+      "metro": 7.99,
+      "sobeys": 9.99,
+      "superstore": 5.97,
+      "walmart": 5.77
+     }
     }
    }
   },
@@ -1823,6 +1951,20 @@
       "sobeys": 4.99,
       "walmart": 3.93
      }
+    },
+    "2026-12-17": {
+     "p": 3.93,
+     "per": null,
+     "product": "Great Value Large 12 Eggs L",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "farmboy": 4.99,
+      "freshco": 7.99,
+      "metro": 4.44,
+      "sobeys": 5.99,
+      "walmart": 3.93
+     }
     }
    }
   },
@@ -1950,6 +2092,16 @@
      }
     },
     "2026-12-10": {
+     "p": 2.97,
+     "per": null,
+     "product": "Mott's Fruitsations Mott\u2019s Fruitsations Unsweetened Apple Sauce 620 Ml",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 2.97
+     }
+    },
+    "2026-12-17": {
      "p": 2.97,
      "per": null,
      "product": "Mott's Fruitsations Mott\u2019s Fruitsations Unsweetened Apple Sauce 620 Ml",
@@ -2099,6 +2251,17 @@
      "stores": {
       "walmart": 8.98
      }
+    },
+    "2026-12-17": {
+     "p": 8.98,
+     "per": null,
+     "product": "Extra Lean Ground Beef, Your Fresh Market",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "sobeys": 8.99,
+      "walmart": 8.98
+     }
     }
    }
   },
@@ -2241,6 +2404,17 @@
       "metro": 4.88,
       "walmart": 7.98
      }
+    },
+    "2026-12-17": {
+     "p": 5.99,
+     "per": "lb",
+     "product": "FAMILY PACK LEAN GROUND BEEF",
+     "source": "flyer",
+     "store": "farmboy",
+     "stores": {
+      "farmboy": 5.99,
+      "walmart": 7.98
+     }
     }
    }
   },
@@ -2376,6 +2550,17 @@
      "p": 6.49,
      "per": null,
      "product": "LACTANTIA OR NATREL LACTOSE FREE MILK",
+     "source": "flyer",
+     "store": "metro",
+     "stores": {
+      "metro": 6.49,
+      "walmart": 6.68
+     }
+    },
+    "2026-12-17": {
+     "p": 6.49,
+     "per": null,
+     "product": "LACTANTIA LACTOSE FREE MILK",
      "source": "flyer",
      "store": "metro",
      "stores": {
@@ -2564,6 +2749,21 @@
       "superstore": 5.5,
       "walmart": 3.64
      }
+    },
+    "2026-12-17": {
+     "p": 3.64,
+     "per": null,
+     "product": "Sealtest Skim 0% Milk 1l 1 L",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "loblaws": 6.0,
+      "longos": 9.99,
+      "metro": 6.49,
+      "sobeys": 7.19,
+      "superstore": 6.0,
+      "walmart": 3.64
+     }
     }
    }
   },
@@ -2691,6 +2891,16 @@
      "stores": {
       "walmart": 2.98
      }
+    },
+    "2026-12-17": {
+     "p": 2.98,
+     "per": null,
+     "product": "Oreo Mini Original Chocolate Sandwich Cookies, Peanut Free Snack, School Snacks,",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 2.98
+     }
     }
    }
   },
@@ -2808,6 +3018,16 @@
      }
     },
     "2026-12-10": {
+     "p": 2.98,
+     "per": null,
+     "product": "Oreo, Mini Golden Cookies, Made In A Peanut-Free Facility, School Snacks 200 G",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 2.98
+     }
+    },
+    "2026-12-17": {
      "p": 2.98,
      "per": null,
      "product": "Oreo, Mini Golden Cookies, Made In A Peanut-Free Facility, School Snacks 200 G",
@@ -2985,6 +3205,20 @@
       "loblaws": 4.5,
       "sobeys": 4.99,
       "superstore": 6.98,
+      "walmart": 4.46
+     }
+    },
+    "2026-12-17": {
+     "p": 3.49,
+     "per": null,
+     "product": "COMPLIMENTS Orange or Apple Juice",
+     "source": "flyer",
+     "store": "sobeys",
+     "stores": {
+      "farmboy": 8.49,
+      "freshco": 5.96,
+      "sobeys": 3.49,
+      "superstore": 5.5,
       "walmart": 4.46
      }
     }
@@ -3187,6 +3421,22 @@
       "superstore": 3.5,
       "walmart": 1.44
      }
+    },
+    "2026-12-17": {
+     "p": 1.44,
+     "per": null,
+     "product": "Heinz Scooby-Doo Shaped Pasta 398 Ml",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "freshco": 2.99,
+      "loblaws": 7.5,
+      "longos": 1.99,
+      "metro": 1.99,
+      "sobeys": 1.99,
+      "superstore": 2.5,
+      "walmart": 1.44
+     }
     }
    }
   },
@@ -3381,6 +3631,22 @@
       "superstore": 2.77,
       "walmart": 3.44
      }
+    },
+    "2026-12-17": {
+     "p": 1.49,
+     "per": "lb",
+     "product": "Fresh White, Red or Yellow Flesh Potatoes",
+     "source": "flyer",
+     "store": "longos",
+     "stores": {
+      "freshco": 6.0,
+      "loblaws": 4.0,
+      "longos": 1.49,
+      "metro": 2.99,
+      "sobeys": 4.49,
+      "superstore": 5.0,
+      "walmart": 3.94
+     }
     }
    }
   },
@@ -3527,6 +3793,16 @@
       "metro": 1.49,
       "walmart": 2.84
      }
+    },
+    "2026-12-17": {
+     "p": 2.84,
+     "per": null,
+     "product": "Spinach",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 2.84
+     }
     }
    }
   },
@@ -3644,6 +3920,16 @@
      }
     },
     "2026-12-10": {
+     "p": 4.97,
+     "per": null,
+     "product": "Stonemill\u00ae San Francisco Style Sourdough Bread, 550 G",
+     "source": "ecom",
+     "store": "walmart",
+     "stores": {
+      "walmart": 4.97
+     }
+    },
+    "2026-12-17": {
      "p": 4.97,
      "per": null,
      "product": "Stonemill\u00ae San Francisco Style Sourdough Bread, 550 G",
@@ -3797,6 +4083,18 @@
      "store": "walmart",
      "stores": {
       "walmart": 5.37
+     }
+    },
+    "2026-12-17": {
+     "p": 7.5,
+     "per": null,
+     "product": "PC\u00ae GREENHOUSE GROWN STRAWBERRIES, 340 G",
+     "source": "flyer",
+     "store": "loblaws",
+     "stores": {
+      "loblaws": 7.5,
+      "longos": 11.99,
+      "walmart": 9.97
      }
     }
    }
@@ -3998,10 +4296,25 @@
       "superstore": 3.25,
       "walmart": 2.27
      }
+    },
+    "2026-12-17": {
+     "p": 1.46,
+     "per": null,
+     "product": "O\u00eekos high protein drinkable Greek yogurt",
+     "source": "flyer",
+     "store": "walmart",
+     "stores": {
+      "freshco": 4.94,
+      "loblaws": 4.5,
+      "metro": 4.49,
+      "sobeys": 3.99,
+      "superstore": 2.49,
+      "walmart": 1.46
+     }
     }
    }
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-16T20:15:29.069262+00:00"
+ "updated": "2026-12-17T17:11:44.723789+00:00"
 }
