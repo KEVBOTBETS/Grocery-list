@@ -562,7 +562,7 @@
      "store": "longos",
      "stores": {
       "costco": 13.99,
-      "farmboy": 5.99,
+      "farmboy": 3.99,
       "longos": 3.49,
       "metro": 3.99,
       "sobeys": 4.99,
@@ -1326,10 +1326,10 @@
      }
     },
     "2026-12-17": {
-     "p": 3.98,
+     "p": 3.97,
      "per": null,
-     "product": "Great Value Thick Cheddar Style Process Cheese Slices",
-     "source": "ecom",
+     "product": "Philadelphia cream cheese",
+     "source": "flyer",
      "store": "walmart",
      "stores": {
       "costco": 189.99,
@@ -1340,7 +1340,7 @@
       "metro": 4.44,
       "sobeys": 5.49,
       "superstore": 6.0,
-      "walmart": 3.98
+      "walmart": 3.97
      }
     }
    }
@@ -4300,7 +4300,7 @@
     "2026-12-17": {
      "p": 1.46,
      "per": null,
-     "product": "O\u00eekos high protein drinkable Greek yogurt",
+     "product": "Oikos high protein drinkable Greek yogurt",
      "source": "flyer",
      "store": "walmart",
      "stores": {
@@ -4316,5 +4316,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-17T17:11:44.723789+00:00"
+ "updated": "2026-12-18T16:44:39.368459+00:00"
 }
