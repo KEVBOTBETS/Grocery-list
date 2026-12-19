@@ -1326,18 +1326,18 @@
      }
     },
     "2026-12-17": {
-     "p": 3.97,
+     "p": 3.49,
      "per": null,
-     "product": "Philadelphia cream cheese",
+     "product": "LACTANTIA CREAM CHEESE OR MARGARINE",
      "source": "flyer",
-     "store": "walmart",
+     "store": "metro",
      "stores": {
       "costco": 189.99,
       "farmboy": 27.17,
       "freshco": 4.99,
       "loblaws": 7.0,
       "longos": 6.99,
-      "metro": 4.44,
+      "metro": 3.49,
       "sobeys": 5.49,
       "superstore": 6.0,
       "walmart": 3.97
@@ -4300,7 +4300,7 @@
     "2026-12-17": {
      "p": 1.46,
      "per": null,
-     "product": "Oikos high protein drinkable Greek yogurt",
+     "product": "O\u00eekos high protein drinkable Greek yogurt",
      "source": "flyer",
      "store": "walmart",
      "stores": {
@@ -4316,5 +4316,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-18T16:44:39.368459+00:00"
+ "updated": "2026-12-19T15:51:50.828332+00:00"
 }
