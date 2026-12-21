@@ -561,7 +561,6 @@
      "source": "flyer",
      "store": "longos",
      "stores": {
-      "costco": 13.99,
       "farmboy": 3.99,
       "longos": 3.49,
       "metro": 3.99,
@@ -4316,5 +4315,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-20T16:05:43.930647+00:00"
+ "updated": "2026-12-21T20:11:56.380938+00:00"
 }
