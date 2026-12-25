@@ -154,7 +154,6 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "sobeys": 2.99,
       "walmart": 2.97
      }
     }
@@ -383,9 +382,9 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 5.99,
       "freshco": 1.99,
       "metro": 2.49,
+      "sobeys": 3.44,
       "walmart": 0.41
      }
     }
@@ -1423,20 +1422,18 @@
      }
     },
     "2026-12-24": {
-     "p": 3.97,
+     "p": 3.49,
      "per": null,
-     "product": "Philadelphia cream cheese",
+     "product": "LACTANTIA CREAM CHEESE OR MARGARINE",
      "source": "flyer",
-     "store": "walmart",
+     "store": "metro",
      "stores": {
-      "farmboy": 27.17,
-      "freshco": 4.99,
-      "loblaws": 7.0,
-      "longos": 6.99,
-      "metro": 4.44,
-      "sobeys": 5.49,
-      "superstore": 6.5,
-      "walmart": 3.97
+      "costco": 74.99,
+      "freshco": 6.0,
+      "loblaws": 30.0,
+      "metro": 3.49,
+      "sobeys": 4.77,
+      "walmart": 3.98
      }
     }
    }
@@ -1649,9 +1646,6 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "loblaws": 14.0,
-      "longos": 11.99,
-      "sobeys": 6.49,
       "walmart": 2.98
      }
     }
@@ -1890,10 +1884,8 @@
      "stores": {
       "costco": 15.49,
       "freshco": 15.99,
-      "loblaws": 7.5,
       "metro": 7.99,
-      "sobeys": 9.99,
-      "superstore": 5.97,
+      "sobeys": 8.49,
       "walmart": 5.77
      }
     }
@@ -2098,10 +2090,8 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 4.99,
-      "freshco": 7.99,
       "metro": 4.44,
-      "sobeys": 5.99,
+      "sobeys": 4.99,
       "walmart": 3.93
      }
     }
@@ -2419,7 +2409,6 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "sobeys": 8.99,
       "walmart": 8.98
      }
     }
@@ -2584,6 +2573,7 @@
      "store": "farmboy",
      "stores": {
       "farmboy": 5.99,
+      "sobeys": 9.0,
       "walmart": 7.98
      }
     }
@@ -2954,11 +2944,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "loblaws": 6.0,
-      "longos": 9.99,
       "metro": 6.49,
-      "sobeys": 7.19,
-      "superstore": 6.0,
       "walmart": 3.64
      }
     }
@@ -3666,12 +3652,9 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "freshco": 2.99,
-      "loblaws": 7.5,
-      "longos": 1.99,
+      "loblaws": 20.0,
       "metro": 1.99,
-      "sobeys": 1.99,
-      "superstore": 2.5,
+      "sobeys": 5.99,
       "walmart": 1.44
      }
     }
@@ -4598,23 +4581,21 @@
      }
     },
     "2026-12-24": {
-     "p": 1.46,
+     "p": 1.0,
      "per": null,
-     "product": "O\u00eekos high protein drinkable Greek yogurt",
+     "product": "Yop Drinkable Yogurt",
      "source": "flyer",
-     "store": "walmart",
+     "store": "sobeys",
      "stores": {
       "freshco": 4.94,
-      "loblaws": 4.5,
       "metro": 4.49,
-      "sobeys": 3.99,
-      "superstore": 2.49,
-      "walmart": 1.46
+      "sobeys": 1.0,
+      "walmart": 2.27
      }
     }
    }
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-24T17:41:31.555975+00:00"
+ "updated": "2026-12-25T17:40:49.774132+00:00"
 }
