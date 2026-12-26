@@ -382,9 +382,13 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 2.88,
       "freshco": 1.99,
+      "loblaws": 3.0,
+      "longos": 4.99,
       "metro": 2.49,
       "sobeys": 3.44,
+      "superstore": 5.0,
       "walmart": 0.41
      }
     }
@@ -593,17 +597,17 @@
      }
     },
     "2026-12-24": {
-     "p": 3.49,
+     "p": 2.88,
      "per": null,
-     "product": "Schneiders Bacon or Fully Cooked Strips",
+     "product": "SELECTION BACON 375\u00a0G, SELECTED VARIETIES, 2.88 EA. OR LEGACY PEAMEAL CHUB 2.88/",
      "source": "flyer",
-     "store": "longos",
+     "store": "metro",
      "stores": {
       "farmboy": 3.99,
-      "longos": 3.49,
-      "metro": 3.99,
-      "sobeys": 4.99,
-      "superstore": 3.5,
+      "loblaws": 4.0,
+      "metro": 2.88,
+      "sobeys": 3.99,
+      "superstore": 4.0,
       "walmart": 3.97
      }
     }
@@ -1424,16 +1428,19 @@
     "2026-12-24": {
      "p": 3.49,
      "per": null,
-     "product": "LACTANTIA CREAM CHEESE OR MARGARINE",
+     "product": "COMPLIMENTS Cream Cheese or Spread",
      "source": "flyer",
-     "store": "metro",
+     "store": "sobeys",
      "stores": {
-      "costco": 74.99,
-      "freshco": 6.0,
-      "loblaws": 30.0,
-      "metro": 3.49,
-      "sobeys": 4.77,
-      "walmart": 3.98
+      "costco": 69.99,
+      "farmboy": 4.99,
+      "freshco": 3.99,
+      "loblaws": 5.0,
+      "longos": 4.99,
+      "metro": 5.49,
+      "sobeys": 3.49,
+      "superstore": 7.0,
+      "walmart": 3.97
      }
     }
    }
@@ -1646,6 +1653,9 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 9.99,
+      "metro": 10.49,
+      "superstore": 14.0,
       "walmart": 2.98
      }
     }
@@ -1876,16 +1886,18 @@
      }
     },
     "2026-12-24": {
-     "p": 5.77,
+     "p": 4.99,
      "per": null,
-     "product": "Great Value Instant Coffee 200 G",
-     "source": "ecom",
-     "store": "walmart",
+     "product": "LAVAZZA GROUND COFFEE",
+     "source": "flyer",
+     "store": "metro",
      "stores": {
       "costco": 15.49,
       "freshco": 15.99,
-      "metro": 7.99,
+      "loblaws": 15.0,
+      "metro": 4.99,
       "sobeys": 8.49,
+      "superstore": 16.99,
       "walmart": 5.77
      }
     }
@@ -2090,8 +2102,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "metro": 4.44,
+      "farmboy": 4.99,
+      "metro": 4.99,
       "sobeys": 4.99,
+      "superstore": 6.95,
       "walmart": 3.93
      }
     }
@@ -2730,13 +2744,13 @@
      }
     },
     "2026-12-24": {
-     "p": 6.49,
+     "p": 6.25,
      "per": null,
-     "product": "LACTANTIA LACTOSE FREE MILK",
+     "product": "NEILSON TRUTASTE 1%, 2% OR SKIM, 4 L OR LACTOSE FREE, 2 L MILK",
      "source": "flyer",
-     "store": "metro",
+     "store": "superstore",
      "stores": {
-      "metro": 6.49,
+      "superstore": 6.25,
       "walmart": 6.68
      }
     }
@@ -2944,7 +2958,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "metro": 6.49,
+      "superstore": 6.25,
       "walmart": 3.64
      }
     }
@@ -3652,9 +3666,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "loblaws": 20.0,
-      "metro": 1.99,
+      "loblaws": 5.0,
+      "metro": 5.99,
       "sobeys": 5.99,
+      "superstore": 2.5,
       "walmart": 1.44
      }
     }
@@ -4354,14 +4369,14 @@
      }
     },
     "2026-12-24": {
-     "p": 7.5,
+     "p": 4.99,
      "per": null,
-     "product": "PC\u00ae GREENHOUSE GROWN STRAWBERRIES, 340 G",
+     "product": "Fresh Strawberries",
      "source": "flyer",
-     "store": "loblaws",
+     "store": "longos",
      "stores": {
-      "loblaws": 7.5,
-      "longos": 11.99,
+      "loblaws": 6.0,
+      "longos": 4.99,
       "walmart": 9.97
      }
     }
@@ -4588,8 +4603,10 @@
      "store": "sobeys",
      "stores": {
       "freshco": 4.94,
-      "metro": 4.49,
+      "loblaws": 4.0,
+      "metro": 3.99,
       "sobeys": 1.0,
+      "superstore": 3.5,
       "walmart": 2.27
      }
     }
@@ -4597,5 +4614,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-25T17:40:49.774132+00:00"
+ "updated": "2026-12-26T16:50:09.806523+00:00"
 }
