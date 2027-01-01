@@ -409,12 +409,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 2.88,
-      "freshco": 1.99,
+      "freshco": 4.99,
       "loblaws": 3.0,
-      "longos": 4.99,
       "metro": 2.49,
-      "sobeys": 3.44,
+      "sobeys": 1.44,
       "superstore": 1.99,
       "walmart": 0.41
      }
@@ -648,7 +646,7 @@
       "farmboy": 3.99,
       "loblaws": 7.0,
       "metro": 2.88,
-      "sobeys": 3.99,
+      "sobeys": 5.49,
       "superstore": 3.0,
       "walmart": 3.97
      }
@@ -806,6 +804,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "sobeys": 6.0,
       "walmart": 0.29
      }
     }
@@ -1059,12 +1058,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 3.99,
-      "freshco": 2.79,
+      "freshco": 2.0,
       "loblaws": 3.0,
-      "longos": 9.99,
       "metro": 3.5,
-      "sobeys": 3.5,
+      "sobeys": 2.49,
       "superstore": 2.5,
       "walmart": 1.97
      }
@@ -1269,12 +1266,11 @@
     "2026-12-31": {
      "p": 4.97,
      "per": null,
-     "product": "Gay Lea Salted Butter 454 G",
+     "product": "Gay Lea Unsalted Butter 454 G",
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 5.49,
-      "sobeys": 4.99,
+      "sobeys": 7.99,
       "walmart": 4.97
      }
     }
@@ -1531,14 +1527,12 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "costco": 74.99,
-      "farmboy": 4.99,
-      "freshco": 3.99,
+      "costco": 69.99,
+      "freshco": 4.99,
       "loblaws": 4.0,
-      "longos": 4.99,
       "metro": 5.49,
-      "sobeys": 4.77,
-      "superstore": 5.5,
+      "sobeys": 4.99,
+      "superstore": 4.29,
       "walmart": 3.98
      }
     }
@@ -1766,7 +1760,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 9.99,
+      "freshco": 7.0,
       "loblaws": 10.0,
       "metro": 10.49,
       "superstore": 10.0,
@@ -2023,10 +2017,10 @@
      "store": "metro",
      "stores": {
       "costco": 10.99,
-      "freshco": 15.99,
+      "freshco": 5.99,
       "loblaws": 24.0,
       "metro": 4.99,
-      "sobeys": 8.49,
+      "sobeys": 6.0,
       "superstore": 5.88,
       "walmart": 5.77
      }
@@ -2245,7 +2239,6 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
-      "farmboy": 4.99,
       "metro": 4.99,
       "sobeys": 4.99,
       "walmart": 3.93
@@ -2407,12 +2400,13 @@
      }
     },
     "2026-12-31": {
-     "p": 2.97,
+     "p": 2.5,
      "per": null,
-     "product": "Mott's Fruitsations Mott\u2019s Fruitsations Unsweetened Apple Sauce 620 Ml",
-     "source": "ecom",
-     "store": "walmart",
+     "product": "Crunchy or Trail Mix Granola Bars, Fruit Snacks or Gushers or Fruitsations or PR",
+     "source": "flyer",
+     "store": "sobeys",
      "stores": {
+      "sobeys": 2.5,
       "walmart": 2.97
      }
     }
@@ -2762,7 +2756,6 @@
      "store": "farmboy",
      "stores": {
       "farmboy": 5.99,
-      "sobeys": 9.0,
       "superstore": 16.5,
       "walmart": 7.98
      }
@@ -3155,6 +3148,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "freshco": 3.99,
       "superstore": 4.0,
       "walmart": 3.64
      }
@@ -3651,15 +3645,14 @@
      }
     },
     "2026-12-31": {
-     "p": 4.46,
+     "p": 3.99,
      "per": null,
-     "product": "Oasis Orange Mango Fruit Juice 1.6 L 1.6 L",
-     "source": "ecom",
-     "store": "walmart",
+     "product": "Tropicana Orange Juice 1.36 L",
+     "source": "flyer",
+     "store": "freshco",
      "stores": {
-      "farmboy": 5.49,
+      "freshco": 3.99,
       "metro": 4.49,
-      "sobeys": 4.99,
       "superstore": 5.25,
       "walmart": 4.46
      }
@@ -3895,15 +3888,16 @@
      }
     },
     "2026-12-31": {
-     "p": 1.44,
+     "p": 1.0,
      "per": null,
-     "product": "Heinz Scooby-Doo Shaped Pasta 398 Ml",
-     "source": "ecom",
-     "store": "walmart",
+     "product": "Granoro Pasta 450 g",
+     "source": "flyer",
+     "store": "freshco",
      "stores": {
+      "freshco": 1.0,
       "loblaws": 2.5,
       "metro": 5.99,
-      "sobeys": 5.99,
+      "sobeys": 3.99,
       "superstore": 2.0,
       "walmart": 1.44
      }
@@ -4135,16 +4129,15 @@
      }
     },
     "2026-12-31": {
-     "p": 3.99,
-     "per": null,
-     "product": "Creamer Potatoes",
+     "p": 1.47,
+     "per": "lb",
+     "product": "Bulk Potatoes",
      "source": "flyer",
-     "store": "farmboy",
+     "store": "sobeys",
      "stores": {
-      "farmboy": 3.99,
-      "freshco": 6.0,
       "loblaws": 5.0,
-      "metro": 4.49
+      "metro": 4.49,
+      "sobeys": 1.47
      }
     }
    }
@@ -4321,6 +4314,7 @@
      "source": "flyer",
      "store": "walmart",
      "stores": {
+      "freshco": 1.99,
       "loblaws": 2.48,
       "walmart": 1.98
      }
@@ -4913,5 +4907,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2026-12-31T18:39:31.490846+00:00"
+ "updated": "2027-01-01T18:50:20.847978+00:00"
 }
