@@ -409,9 +409,11 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 1.75,
       "freshco": 4.99,
       "loblaws": 3.0,
-      "metro": 2.49,
+      "longos": 2.99,
+      "metro": 0.99,
       "sobeys": 1.44,
       "superstore": 1.99,
       "walmart": 0.41
@@ -1058,9 +1060,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 5.99,
       "freshco": 2.0,
       "loblaws": 3.0,
-      "metro": 3.5,
+      "metro": 2.99,
       "sobeys": 2.49,
       "superstore": 2.5,
       "walmart": 1.97
@@ -1266,10 +1269,12 @@
     "2026-12-31": {
      "p": 4.97,
      "per": null,
-     "product": "Gay Lea Unsalted Butter 454 G",
+     "product": "Gay Lea Salted Butter 454 G",
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 5.49,
+      "longos": 5.99,
       "sobeys": 7.99,
       "walmart": 4.97
      }
@@ -1523,14 +1528,16 @@
     "2026-12-31": {
      "p": 3.98,
      "per": null,
-     "product": "Great Value Thick Cheddar Style Process Cheese Slices",
+     "product": "Great Value Cheddar-Style Process Cheese Product",
      "source": "ecom",
      "store": "walmart",
      "stores": {
       "costco": 69.99,
+      "farmboy": 3.99,
       "freshco": 4.99,
       "loblaws": 4.0,
-      "metro": 5.49,
+      "longos": 9.99,
+      "metro": 4.49,
       "sobeys": 4.99,
       "superstore": 4.29,
       "walmart": 3.98
@@ -1760,9 +1767,10 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "farmboy": 11.29,
       "freshco": 7.0,
       "loblaws": 10.0,
-      "metro": 10.49,
+      "metro": 4.99,
       "superstore": 10.0,
       "walmart": 2.98
      }
@@ -2239,6 +2247,7 @@
      "source": "ecom",
      "store": "walmart",
      "stores": {
+      "longos": 3.99,
       "metro": 4.99,
       "sobeys": 4.99,
       "walmart": 3.93
@@ -2406,6 +2415,7 @@
      "source": "flyer",
      "store": "sobeys",
      "stores": {
+      "metro": 3.49,
       "sobeys": 2.5,
       "walmart": 2.97
      }
@@ -2573,12 +2583,13 @@
      }
     },
     "2026-12-31": {
-     "p": 8.98,
-     "per": null,
-     "product": "Extra Lean Ground Beef, Your Fresh Market",
-     "source": "ecom",
-     "store": "walmart",
+     "p": 5.88,
+     "per": "lb",
+     "product": "EXTRA LEAN GROUND BEEF VALUE PACK",
+     "source": "flyer",
+     "store": "metro",
      "stores": {
+      "metro": 5.88,
       "walmart": 8.98
      }
     }
@@ -3149,6 +3160,8 @@
      "store": "walmart",
      "stores": {
       "freshco": 3.99,
+      "longos": 6.49,
+      "metro": 3.9,
       "superstore": 4.0,
       "walmart": 3.64
      }
@@ -3651,8 +3664,8 @@
      "source": "flyer",
      "store": "freshco",
      "stores": {
+      "farmboy": 5.49,
       "freshco": 3.99,
-      "metro": 4.49,
       "superstore": 5.25,
       "walmart": 4.46
      }
@@ -3894,9 +3907,11 @@
      "source": "flyer",
      "store": "freshco",
      "stores": {
+      "farmboy": 2.79,
       "freshco": 1.0,
       "loblaws": 2.5,
-      "metro": 5.99,
+      "longos": 2.0,
+      "metro": 2.22,
       "sobeys": 3.99,
       "superstore": 2.0,
       "walmart": 1.44
@@ -4135,8 +4150,9 @@
      "source": "flyer",
      "store": "sobeys",
      "stores": {
+      "farmboy": 3.99,
       "loblaws": 5.0,
-      "metro": 4.49,
+      "longos": 3.99,
       "sobeys": 1.47
      }
     }
@@ -4907,5 +4923,5 @@
   }
  },
  "postal": "L1M2E2",
- "updated": "2027-01-01T18:50:20.847978+00:00"
+ "updated": "2027-01-02T17:22:37.338388+00:00"
 }
